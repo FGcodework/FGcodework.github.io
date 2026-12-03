@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-02T02:19:54.987Z"
+    "generated_at": "2026-12-03T07:11:47.631Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -111,7 +111,7 @@
       "release_tag": "j46-v1.9.3",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/tag/j46-v1.9.3",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/download/j46-v1.9.3/plg_system_fgemailremover_j46_v1.9.3.zip",
-      "download_count": 126
+      "download_count": 127
     },
     "plg_fgeditorswitcher": {
       "name": "FG Editor Switcher",
@@ -380,7 +380,7 @@
       "release_tag": "v1.6.2",
       "release_html_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/tag/v1.6.2",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/download/v1.6.2/pkg_fgloginasuser_v1.6.2.zip",
-      "download_count": 58
+      "download_count": 59
     },
     "plg_system_fgadmincustom": {
       "name": "FG Admin Customizer",
@@ -402,12 +402,12 @@
       "html_url": "https://github.com/FGcodework/plg_system_fgadmincustom",
       "stargazers_count": 0,
       "updated_at": "2026-11-20T12:47:27Z",
-      "pushed_at": "2026-11-24T09:54:56Z",
+      "pushed_at": "2026-12-02T12:20:06Z",
       "language": "PHP",
-      "release_tag": "v1.0.9",
-      "release_html_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/tag/v1.0.9",
-      "release_zip_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/download/v1.0.9/plg_system_fgadmincustom_v1.0.9.zip",
-      "download_count": 29
+      "release_tag": "v1.1.1",
+      "release_html_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/tag/v1.1.1",
+      "release_zip_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/download/v1.1.1/plg_system_fgadmincustom_v1.1.1.zip",
+      "download_count": 46
     }
   }
 }
