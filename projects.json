@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-05T20:27:06.382Z"
+    "generated_at": "2026-12-06T07:27:37.325Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -407,7 +407,7 @@
       "release_tag": "v1.4.2",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/tag/v1.4.2",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/download/v1.4.2/plg_system_fgadmincustom_v1.4.2.zip",
-      "download_count": 52
+      "download_count": 55
     }
   }
 }
