@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-08T18:18:38.406Z"
+    "generated_at": "2026-12-09T11:15:07.125Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -138,7 +138,7 @@
       "release_tag": "v2.3.6",
       "release_html_url": "https://github.com/FGcodework/plg_fgeditorswitcher/releases/tag/v2.3.6",
       "release_zip_url": "https://github.com/FGcodework/plg_fgeditorswitcher/releases/download/v2.3.6/plg_fgeditorswitcher_v2.3.6.zip",
-      "download_count": 224
+      "download_count": 225
     },
     "plg_system_fgremovegenerator": {
       "name": "FG Remove Generator",
@@ -164,7 +164,7 @@
       "release_tag": "v1.6.1",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgremovegenerator/releases/tag/v1.6.1",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgremovegenerator/releases/download/v1.6.1/plg_system_fgremovegenerator_v1.6.1.zip",
-      "download_count": 89
+      "download_count": 90
     },
     "plg_system_fgstripcomments": {
       "name": "FG Strip Comments",
@@ -353,7 +353,7 @@
       "release_tag": "v1.28.0",
       "release_html_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/tag/v1.28.0",
       "release_zip_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/download/v1.28.0/com_fgextensionmanager_v1.28.0.zip",
-      "download_count": 22
+      "download_count": 25
     },
     "pkg_fgloginasuser": {
       "name": "FG Login as User",
@@ -380,7 +380,7 @@
       "release_tag": "v1.6.2",
       "release_html_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/tag/v1.6.2",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/download/v1.6.2/pkg_fgloginasuser_v1.6.2.zip",
-      "download_count": 60
+      "download_count": 63
     },
     "plg_system_fgadmincustom": {
       "name": "FG Admin Customizer",
@@ -407,7 +407,7 @@
       "release_tag": "v1.4.2",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/tag/v1.4.2",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/download/v1.4.2/plg_system_fgadmincustom_v1.4.2.zip",
-      "download_count": 58
+      "download_count": 59
     }
   }
 }
