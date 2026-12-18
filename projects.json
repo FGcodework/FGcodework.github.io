@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-18T12:40:23.340Z"
+    "generated_at": "2026-12-18T21:56:49.452Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -326,7 +326,7 @@
       "release_tag": "v1.19.1",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/tag/v1.19.1",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/download/v1.19.1/plg_system_fgfaviconmanager_v1.19.1.zip",
-      "download_count": 77
+      "download_count": 92
     },
     "com_fgextensionmanager": {
       "name": "FG Extension Manager",
@@ -348,12 +348,12 @@
       "html_url": "https://github.com/FGcodework/com_fgextensionmanager",
       "stargazers_count": 1,
       "updated_at": "2026-11-05T08:21:19Z",
-      "pushed_at": "2026-11-23T21:10:30Z",
+      "pushed_at": "2026-12-18T19:35:20Z",
       "language": "PHP",
-      "release_tag": "v1.28.0",
-      "release_html_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/tag/v1.28.0",
-      "release_zip_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/download/v1.28.0/com_fgextensionmanager_v1.28.0.zip",
-      "download_count": 29
+      "release_tag": "v1.28.2",
+      "release_html_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/tag/v1.28.2",
+      "release_zip_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/download/v1.28.2/com_fgextensionmanager_v1.28.2.zip",
+      "download_count": 36
     },
     "pkg_fgloginasuser": {
       "name": "FG Login as User",
