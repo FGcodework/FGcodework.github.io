@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-20T12:09:10.773Z"
+    "generated_at": "2026-12-20T21:33:58.224Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -380,7 +380,7 @@
       "release_tag": "v1.6.2",
       "release_html_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/tag/v1.6.2",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/download/v1.6.2/pkg_fgloginasuser_v1.6.2.zip",
-      "download_count": 68
+      "download_count": 69
     },
     "plg_system_fgadmincustom": {
       "name": "FG Admin Customizer",
@@ -407,7 +407,7 @@
       "release_tag": "v1.4.2",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/tag/v1.4.2",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgadmincustom/releases/download/v1.4.2/plg_system_fgadmincustom_v1.4.2.zip",
-      "download_count": 60
+      "download_count": 62
     }
   }
 }
