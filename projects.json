@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-21T05:34:40.135Z"
+    "generated_at": "2026-12-21T15:11:11.895Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -111,7 +111,7 @@
       "release_tag": "j46-v1.9.3",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/tag/j46-v1.9.3",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/download/j46-v1.9.3/plg_system_fgemailremover_j46_v1.9.3.zip",
-      "download_count": 139
+      "download_count": 140
     },
     "plg_fgeditorswitcher": {
       "name": "FG Editor Switcher",
