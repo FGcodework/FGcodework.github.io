@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-22T00:30:59.558Z"
+    "generated_at": "2026-12-22T13:57:16.101Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -29,7 +29,7 @@
       "release_tag": "v2.4.0",
       "release_html_url": "https://github.com/FGcodework/plg_content_fgautolightbox/releases/tag/v2.4.0",
       "release_zip_url": "https://github.com/FGcodework/plg_content_fgautolightbox/releases/download/v2.4.0/plg_content_fgautolightbox_v2.4.0_j6x.zip",
-      "download_count": 180
+      "download_count": 181
     },
     "pkg_fgbackendlangswitcher": {
       "name": "FG Backend LangSwitcher",
@@ -56,7 +56,7 @@
       "release_tag": "v1.3.1",
       "release_html_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/tag/v1.3.1",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/download/v1.3.1/pkg_fgbackendlangswitcher_v1.3.1.zip",
-      "download_count": 42
+      "download_count": 43
     },
     "plg_system_fgofflineipwhitelist": {
       "name": "FG Offline IP Whitelist",
@@ -111,7 +111,7 @@
       "release_tag": "j46-v1.9.3",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/tag/j46-v1.9.3",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/download/j46-v1.9.3/plg_system_fgemailremover_j46_v1.9.3.zip",
-      "download_count": 140
+      "download_count": 142
     },
     "plg_fgeditorswitcher": {
       "name": "FG Editor Switcher",
@@ -164,7 +164,7 @@
       "release_tag": "v1.6.1",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgremovegenerator/releases/tag/v1.6.1",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgremovegenerator/releases/download/v1.6.1/plg_system_fgremovegenerator_v1.6.1.zip",
-      "download_count": 91
+      "download_count": 92
     },
     "plg_system_fgstripcomments": {
       "name": "FG Strip Comments",
@@ -299,7 +299,7 @@
       "release_tag": "v1.18.21",
       "release_html_url": "https://github.com/FGcodework/pkg_fgsystemreport/releases/tag/v1.18.21",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgsystemreport/releases/download/v1.18.21/pkg_fgsystemreport_v1.18.21.zip",
-      "download_count": 98
+      "download_count": 99
     },
     "plg_system_fgfaviconmanager": {
       "name": "FG Favicon Manager",
@@ -326,7 +326,7 @@
       "release_tag": "v1.19.1",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/tag/v1.19.1",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/download/v1.19.1/plg_system_fgfaviconmanager_v1.19.1.zip",
-      "download_count": 94
+      "download_count": 96
     },
     "com_fgextensionmanager": {
       "name": "FG Extension Manager",
@@ -353,7 +353,7 @@
       "release_tag": "v1.28.2",
       "release_html_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/tag/v1.28.2",
       "release_zip_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/download/v1.28.2/com_fgextensionmanager_v1.28.2.zip",
-      "download_count": 37
+      "download_count": 39
     },
     "pkg_fgloginasuser": {
       "name": "FG Login as User",
@@ -380,7 +380,7 @@
       "release_tag": "v1.6.2",
       "release_html_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/tag/v1.6.2",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/download/v1.6.2/pkg_fgloginasuser_v1.6.2.zip",
-      "download_count": 70
+      "download_count": 72
     },
     "plg_system_fgadmincustom": {
       "name": "FG Admin Customizer",
