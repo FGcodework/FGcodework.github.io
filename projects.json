@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-25T22:51:11.449Z"
+    "generated_at": "2026-12-26T05:49:33.005Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -83,7 +83,7 @@
       "release_tag": "v1.1.6",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgofflineipwhitelist/releases/tag/v1.1.6",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgofflineipwhitelist/releases/download/v1.1.6/plg_system_fgofflineipwhitelist_v1.1.6.zip",
-      "download_count": 46
+      "download_count": 56
     },
     "plg_system_fgemailremover": {
       "name": "FG Email Remover",
@@ -111,7 +111,7 @@
       "release_tag": "j46-v1.9.3",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/tag/j46-v1.9.3",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/download/j46-v1.9.3/plg_system_fgemailremover_j46_v1.9.3.zip",
-      "download_count": 144
+      "download_count": 154
     },
     "plg_fgeditorswitcher": {
       "name": "FG Editor Switcher",
