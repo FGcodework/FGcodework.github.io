@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-27T22:14:00.752Z"
+    "generated_at": "2026-12-28T06:22:14.138Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -138,7 +138,7 @@
       "release_tag": "v2.3.6",
       "release_html_url": "https://github.com/FGcodework/plg_fgeditorswitcher/releases/tag/v2.3.6",
       "release_zip_url": "https://github.com/FGcodework/plg_fgeditorswitcher/releases/download/v2.3.6/plg_fgeditorswitcher_v2.3.6.zip",
-      "download_count": 239
+      "download_count": 240
     },
     "plg_system_fgremovegenerator": {
       "name": "FG Remove Generator",
