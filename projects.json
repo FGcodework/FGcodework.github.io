@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T22:24:37.251Z"
+    "generated_at": "2026-12-29T07:01:16.213Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -380,7 +380,7 @@
       "release_tag": "v1.6.2",
       "release_html_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/tag/v1.6.2",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/download/v1.6.2/pkg_fgloginasuser_v1.6.2.zip",
-      "download_count": 77
+      "download_count": 78
     },
     "plg_system_fgadmincustom": {
       "name": "FG Admin Customizer",
