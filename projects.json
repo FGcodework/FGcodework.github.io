@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-31T14:34:07.938Z"
+    "generated_at": "2026-12-31T23:33:45.184Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -29,7 +29,7 @@
       "release_tag": "v2.4.0",
       "release_html_url": "https://github.com/FGcodework/plg_content_fgautolightbox/releases/tag/v2.4.0",
       "release_zip_url": "https://github.com/FGcodework/plg_content_fgautolightbox/releases/download/v2.4.0/plg_content_fgautolightbox_v2.4.0_j6x.zip",
-      "download_count": 187
+      "download_count": 188
     },
     "pkg_fgbackendlangswitcher": {
       "name": "FG Backend LangSwitcher",
@@ -56,7 +56,7 @@
       "release_tag": "v1.4.0",
       "release_html_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/tag/v1.4.0",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/download/v1.4.0/pkg_fgbackendlangswitcher_v1.4.0.zip",
-      "download_count": 63
+      "download_count": 64
     },
     "plg_system_fgofflineipwhitelist": {
       "name": "FG Offline IP Whitelist",
@@ -217,7 +217,7 @@
       "release_tag": "v2.1.7",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgresponsivetables/releases/tag/v2.1.7",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgresponsivetables/releases/download/v2.1.7/plg_system_fgresponsivetables_v2.1.7.zip",
-      "download_count": 112
+      "download_count": 113
     },
     "plg_content_fgwatermark": {
       "name": "FG Watermark",
@@ -353,7 +353,7 @@
       "release_tag": "v1.28.2",
       "release_html_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/tag/v1.28.2",
       "release_zip_url": "https://github.com/FGcodework/com_fgextensionmanager/releases/download/v1.28.2/com_fgextensionmanager_v1.28.2.zip",
-      "download_count": 46
+      "download_count": 47
     },
     "pkg_fgloginasuser": {
       "name": "FG Login as User",
@@ -380,7 +380,7 @@
       "release_tag": "v1.6.2",
       "release_html_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/tag/v1.6.2",
       "release_zip_url": "https://github.com/FGcodework/pkg_fgloginasuser/releases/download/v1.6.2/pkg_fgloginasuser_v1.6.2.zip",
-      "download_count": 82
+      "download_count": 84
     },
     "plg_system_fgadmincustom": {
       "name": "FG Admin Customizer",
