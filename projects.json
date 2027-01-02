@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-02T06:04:46.293Z"
+    "generated_at": "2027-01-02T13:38:51.124Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -111,7 +111,7 @@
       "release_tag": "j46-v1.9.3",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/tag/j46-v1.9.3",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgemailremover/releases/download/j46-v1.9.3/plg_system_fgemailremover_j46_v1.9.3.zip",
-      "download_count": 162
+      "download_count": 163
     },
     "plg_fgeditorswitcher": {
       "name": "FG Editor Switcher",
@@ -272,7 +272,7 @@
       "release_tag": "v1.13.4",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgcustomrightclick/releases/tag/v1.13.4",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgcustomrightclick/releases/download/v1.13.4/plg_system_fgcustomrightclick_v1.13.4.zip",
-      "download_count": 90
+      "download_count": 92
     },
     "pkg_fgsystemreport": {
       "name": "FG System Report",
@@ -326,7 +326,7 @@
       "release_tag": "v1.19.1",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/tag/v1.19.1",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/download/v1.19.1/plg_system_fgfaviconmanager_v1.19.1.zip",
-      "download_count": 117
+      "download_count": 118
     },
     "com_fgextensionmanager": {
       "name": "FG Extension Manager",
