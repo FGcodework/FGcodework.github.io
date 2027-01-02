@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T19:49:07.937Z"
+    "generated_at": "2027-01-02T06:04:46.293Z"
   },
   "projects": {
     "plg_content_fgautolightbox": {
@@ -51,12 +51,12 @@
       "html_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher",
       "stargazers_count": 0,
       "updated_at": "2026-10-11T18:17:21Z",
-      "pushed_at": "2026-12-30T12:25:43Z",
+      "pushed_at": "2027-01-01T21:06:17Z",
       "language": "PHP",
-      "release_tag": "v1.4.0",
-      "release_html_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/tag/v1.4.0",
-      "release_zip_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/download/v1.4.0/pkg_fgbackendlangswitcher_v1.4.0.zip",
-      "download_count": 65
+      "release_tag": "v1.4.1",
+      "release_html_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/tag/v1.4.1",
+      "release_zip_url": "https://github.com/FGcodework/pkg_fgbackendlangswitcher/releases/download/v1.4.1/pkg_fgbackendlangswitcher_v1.4.1.zip",
+      "download_count": 69
     },
     "plg_system_fgofflineipwhitelist": {
       "name": "FG Offline IP Whitelist",
@@ -326,7 +326,7 @@
       "release_tag": "v1.19.1",
       "release_html_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/tag/v1.19.1",
       "release_zip_url": "https://github.com/FGcodework/plg_system_fgfaviconmanager/releases/download/v1.19.1/plg_system_fgfaviconmanager_v1.19.1.zip",
-      "download_count": 116
+      "download_count": 117
     },
     "com_fgextensionmanager": {
       "name": "FG Extension Manager",
